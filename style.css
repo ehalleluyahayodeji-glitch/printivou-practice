@@ -1,0 +1,288 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(247, 247, 245);
+}
+.age{
+    display: flex;
+    gap: 20px;
+}
+.age h1{
+    font-size: 15px;
+    gap: 10px;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+    align-items: center;
+    padding: 30px 10px;
+}
+nav p{
+    text-decoration: none;
+}
+.nav a{
+    width: 100%;
+    padding: 30px;
+}
+.number a{
+    text-decoration: none;
+    position: absolute;
+    left: 950px;
+}
+.navbar{
+    width: 90%;
+    padding: 50px 100px;
+    margin-left: 100px;
+    margin-right: 30px;
+    background-color: rgb(237, 233, 218);
+
+}
+.work{
+    width: 90%;
+    height: 500px;
+    padding: 50px 100px;
+    margin-left: 100px;
+    margin-right: 30px;
+    background-color: rgb(237, 233, 218);
+}
+.image img{
+    position: absolute;
+    top: 370px;
+    right: 90px;
+}
+.card-img-top{
+    height: 230px;
+}
+.back:hover img{
+    transform: scale(2.3);
+}
+.variable{
+    margin:50px
+}
+.variable h1{
+    font-size: 60px;
+    font-weight: bold;
+    color: rgb(55, 73, 97);
+    font-family: "DM Serif Display";
+}
+.variable p{
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: rgb(111, 127, 148);
+}
+.variable b{
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(55, 73, 97);
+
+}
+.welcome input {
+    width: 550px;
+    background-color: transparent;
+    border: none;
+
+}
+.welcome{
+    width: 600px;
+    border: 1px solid white;
+    display: flex;
+    padding: 20px;
+    background-color: white;
+}
+.head button{
+    width: 100px;
+    padding: 10px;
+    gap: 10px;
+    border-radius: 15px;
+}
+.btn{
+    color: rgb(214, 126, 128) ;
+    background-color: yellow;
+}
+.group{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 1100px;
+    align-items: center;
+    padding: 0px 20px;
+}
+.group-2 h1{
+    font-family: "DM Serif Display";
+    font-size: 25px;
+    font-weight: 500;
+}
+.group-2 a{
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+}
+.group h1{
+    color: rgb(55, 73, 97);
+    font-family: "DM Serif Display";
+}
+.group a{
+    color: red;
+    text-decoration: none;
+}
+.CARD-ITEM{
+    margin-top: 10px;
+}
+.group-2{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 600px;
+}
+.card-body p{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.page-2{
+    width: 100%;
+    display: flex;
+    gap: 30px;
+    margin:auto;
+    padding: 0 200px;
+    flex-wrap: wrap;
+}
+.come{
+    padding: 50px 200px;
+}
+.come h1{
+    color: rgb(55, 73, 97);
+}
+.come p{
+    color: rgb(90, 101, 130);
+    font-size: 20px;
+}
+.card{
+    cursor: pointer;
+}
+.card img:hover{
+    color: yellow;
+}
+.page-4{
+    padding: 20px;
+    background-color: rgb(237, 246, 252);
+    margin: auto;
+    width: 80%;
+    /* display: flex; */
+}
+.goo{
+    display: flex;
+    
+}
+.con-2{
+    background-color: white;
+    width: 30%;
+    margin: 40px;
+    padding: 30px;
+}
+.con-21 h4{
+    font-size: 15px;
+    padding: 0px 30px;
+
+}
+.con-22 h3{
+    font-size: 15px;
+    padding:  20px 30px;
+}
+.con-1 h1{
+    color: rgb(90, 101, 130);
+    padding: 0 30px;
+    font-size: 25px;
+}
+.page-7{
+    padding: 50px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    background-color: white;
+}
+.page-71{
+    padding-left: 220px;
+    padding-top: 20px;
+    padding-bottom: 0;
+    color: rgb(55, 73, 97);
+    font-family: "DM Serif Display";
+    font-size: 25px;
+}
+.page-72{
+    display: flex;
+    gap: 10px;
+}
+.page-73 p{
+    color: rgb(55, 73, 97);
+    font-weight: bold;
+}
+.page-73 a{
+    text-decoration: none;
+    color: rgb(114, 132, 158);
+}
+.uniform{
+    width: 80%;
+    margin: auto;
+    padding: 10px 100px;
+    background-color: rgb(247, 247, 245)
+}
+.uniform-1 h1{
+    color: rgb(55, 73, 97);
+    font-family: "DM Serif Display";
+    font-size: 25px;
+    padding: 10px;
+
+}
+.uniform-2{
+    display: flex;
+    padding: 50px;
+    gap: 80px;
+}
+.uniform-3 a{
+    display: block;
+}
+.uniform-3 img{
+    color: rgb(79, 101, 130);
+}
+.uniform-3 a{
+    color: rgb(79, 101, 130);
+}
+.footer-head{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    background-color: rgb(55, 73, 97);
+}
+.head-front{
+    padding: 80px;
+    margin: auto;
+}
+.head-front h3{
+    color: rgb(237, 233, 218);
+}
+.head-front p a{
+    color: white;
+    text-decoration: none;
+}
+.footer{
+    padding: 50px;
+    background-color: rgb(204, 203, 202);
+    margin: auto;
+    width: 80%;
+}
+.footer p{
+    color: black;
+    margin: auto;
+    text-align: center;
+}
